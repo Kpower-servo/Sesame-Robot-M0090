@@ -1,3 +1,18 @@
+# Sesame-Robot-M0090 (Kpower Custom PCB Edition)
+
+> **原作者与来源说明 / Original Author & Attribution**
+>
+> 本仓库基于 **[Dorian Todd (`dorianborian`)](https://github.com/dorianborian)**（[doriantodd.com](https://www.doriantodd.com/)）的开源项目 **[dorianborian/sesame-robot](https://github.com/dorianborian/sesame-robot)**（基于上游提交 `62b4d81`，遵循 **[Apache License 2.0](LICENSE)** 开源协议）。完整保留了原作者的 Git 提交历史与许可文件。
+>
+> **改动范围 / What Was Modified**：本项目**仅修改了 PCB 设计（`hardware/pcb/`）**，并在 `hardware/Servo/` 中附带了适配的 Kpower M0090 9G 舵机规格书；其余所有机械 CAD / STL 模型、ESP32 固件、Sesame Studio 软件及文档均来自原作者。
+>
+> - `hardware/pcb/`：由 Kpower (`Kpower-servo`) 使用 **立创EDA标准版（EasyEDA Standard）** 重新设计的 ESP32-S3（`ESPS3-32-N16R8`）控制板（含 `MP2236GJ-Z` 5V 降压、`LM1117-3.3V` LDO、USB Type-C 接口、8 路舵机排针 `IO4~IO7` / `IO10~IO13` 及 0.96" OLED I2C 接口 `IO8`/`IO9`）。详见 [hardware/pcb/README.md](hardware/pcb/README.md)。
+> - `hardware/Servo/`：新增 [Kpower M0090 9G 塑胶壳金属齿微型舵机规格书](hardware/Servo/Kpower-M0090-9G塑胶壳金属齿微型舵机-规格书-2026-6%20(1).pdf)。
+>
+> *This repository is derived from [dorianborian/sesame-robot](https://github.com/dorianborian/sesame-robot) (`62b4d81`) by [Dorian Todd](https://www.doriantodd.com/) under the [Apache License 2.0](LICENSE). Only the PCB (`hardware/pcb/`) was modified, with the Kpower M0090 9G servo datasheet added under `hardware/Servo/`. All CAD/STL files, firmware, software, and guides are from the original author.*
+
+---
+
 # The Sesame Robot Project 
 ___
 ![License](https://img.shields.io/badge/License-APACHE2.0-yellow)
